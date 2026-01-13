@@ -1,0 +1,60 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Full page height */
+html,
+body {
+  height: 100%;
+}
+
+/* Main wrapper */
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Content grows, footer stays bottom */
+.content {
+  flex: 1;
+  padding: 20px;
+}
+
+/* Header */
+.header {
+  background: #333;
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header ul {
+  list-style: none;
+  display: flex;
+}
+
+.header ul li {
+  margin-left: 15px;
+}
+
+.header ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+.nav li a:hover {
+  color: #00c3ff;
+}
+
+/* Footer */
+.footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}

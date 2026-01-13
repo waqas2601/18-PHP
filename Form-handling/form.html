@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Form Handling with PHP</title>
+  </head>
+  <body>
+    <form action="./form.php" method="post">
+      <input type="text" name="name" placeholder="Enter user name" />
+      <br /><br />
+      <input type="text" name="email" placeholder="Enter user email" />
+      <br /><br />
+      <input
+        type="password"
+        name="password"
+        placeholder="Enter user password"
+      />
+      <br /><br />
+      <input type="checkbox" name="skills[]" value="php" /><span>PHP</span>
+      <br />
+      <input type="checkbox" name="skills[]" value="javascript" /><span
+        >Javascript</span
+      >
+      <br /><input type="checkbox" name="skills[]" value="react" /><span
+        >React</span
+      >
+      <br /><input type="checkbox" name="skills[]" value="laravel" /><span
+        >Laravel</span
+      >
+      <br /><br />
+      <input type="radio" name="gender" value="male" /><span>Male</span>
+      <br />
+      <input type="radio" name="gender" value="female" /><span>Female</span>
+      <br /><br />
+      <select name="city">
+        <option>Select your city</option>
+
+        <option value="islamabad">Islamabad</option>
+        <option value="karachi">Karachi</option>
+        <option value="peshawer">Peshawer</option>
+      </select>
+      <br /><br />
+      <textarea name="bio"></textarea>
+      <br /><br />
+      <button>Sign up</button>
+    </form>
+  </body>
+</html>
